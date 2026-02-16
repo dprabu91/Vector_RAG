@@ -1,0 +1,32 @@
+Name: Alice
+Age: 28
+Location: Dallas
+Looking for: Male
+Interests: Hiking, Movies, Cooking
+
+Name: Bob
+Age: 30
+Location: Plano
+Looking for: Female
+Interests: Football, Travel, Music
+
+Name: Tyler
+Age: 26
+Location: Nashville, TN
+Interests: guitar, BBQ, fishing
+Personality: down-to-earth, friendly
+Looking for: long-term relationship
+
+Name: Amara
+Age: 32
+Location: Atlanta, GA
+Interests: podcasts, tennis, traveling
+Personality: driven, communicative
+Looking for: serious relationship
+
+Name: Julian
+Age: 34
+Location: New York, NY
+Interests: modern art, running, stocks
+Personality: analytical, sharp-witted
+Looking for: long-term relationship
